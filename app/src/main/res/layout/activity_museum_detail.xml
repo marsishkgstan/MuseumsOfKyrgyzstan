@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- 1. Большая картинка музея -->
+        <ImageView
+            android:id="@+id/imageViewDetailCover"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:scaleType="centerCrop"
+            android:background="#CCCCCC" />
+
+        <!-- 2. Название музея -->
+        <TextView
+            android:id="@+id/textViewDetailName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Название музея"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- 3. Город -->
+        <TextView
+            android:id="@+id/textViewDetailCity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Город"
+            android:textSize="18sp"
+            android:textColor="#666666" />
+
+        <!-- 4. Адрес -->
+        <TextView
+            android:id="@+id/textViewDetailAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Адрес музея"
+            android:textSize="16sp" />
+
+        <!-- 5. Часы работы -->
+        <TextView
+            android:id="@+id/textViewDetailHours"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Часы работы: "
+            android:textSize="16sp" />
+
+        <!-- 6. Цена билета -->
+        <TextView
+            android:id="@+id/textViewDetailPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Билет: "
+            android:textSize="16sp" />
+
+        <!-- 7. Описание музея -->
+        <TextView
+            android:id="@+id/textViewDetailDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:lineSpacingExtra="4dp"
+            android:text="Описание музея будет здесь..."
+            android:textSize="16sp" />
+        <!-- Заголовок экспонатов -->
+        <TextView
+            android:id="@+id/textViewExhibitsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Экспонаты:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:visibility="gone" /> <!-- Сначала скрываем -->
+
+        <!-- RecyclerView для экспонатов -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewExhibits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:visibility="gone" /> <!-- Сначала скрываем -->
+        <!-- Рейтинг музея -->
+        <TextView
+            android:id="@+id/textViewRatingTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Рейтинг музея:"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Средний рейтинг -->
+        <TextView
+            android:id="@+id/textViewAverageRating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Средняя оценка: 0.0 (0 оценок)"
+            android:textSize="16sp" />
+
+        <!-- Компонент для оценки -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Поставьте оценку:"
+            android:textSize="16sp" />
+
+        <!-- Наш кастомный рейтинг-бар -->
+        <com.example.museumsofkyrgyzstan.view.RatingBarView
+            android:id="@+id/ratingBarView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" />
+
+        <!-- Кнопка для отправки оценки -->
+        <Button
+            android:id="@+id/buttonSubmitRating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:text="Оценить"
+            android:visibility="gone" />
+
+        <!-- Сообщение об успешной оценке -->
+        <TextView
+            android:id="@+id/textViewRatingMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:textSize="14sp"
+            android:visibility="gone" />
+        <!-- 8. Кнопка "Назад" -->
+        <Button
+            android:id="@+id/buttonBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="32dp"
+            android:text="Назад" />
+
+    </LinearLayout>
+
+</ScrollView>
